@@ -2,6 +2,7 @@
 
 A cinematic black, charcoal, and electric-orange portfolio showcasing my work in AI/ML, concurrent backend systems, workflow automation, and full-stack software development.
 
+- **Live Portfolio:** [hemanth-rajkumar.vercel.app](https://hemanth-rajkumar.vercel.app)
 - **GitHub:** [github.com/hemanthrajkumarar2007](https://github.com/hemanthrajkumarar2007)
 - **LinkedIn:** [linkedin.com/in/hemanth-rajkumar](https://linkedin.com/in/hemanth-rajkumar)
 - **Email:** [hemanthrajkumarar2007@gmail.com](mailto:hemanthrajkumarar2007@gmail.com)
